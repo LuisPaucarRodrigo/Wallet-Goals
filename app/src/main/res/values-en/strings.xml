@@ -1,0 +1,154 @@
+<resources>
+    <string name="app_name">FlowTrack</string>
+    <string name="settings">Settings</string>
+    <string name="profile">Profile</string>
+    <string name="security">Security</string>
+    <string name="personalization">Personalization</string>
+    <string name="logout">Logout</string>
+    <string name="languages">Languages</string>
+    <string name="themes">Themes</string>
+    <string name="system_default">Default</string>
+    <string name="spanish">Spanish</string>
+    <string name="english">English</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="full_name">Full Name</string>
+    <string name="enter_full_name">Enter Full Name</string>
+    <string name="country_nationality">Country/Nationality</string>
+    <string name="select_country_nationality">Select Country/Nationality</string>
+    <string name="select">Select</string>
+    <string name="gender">Gender</string>
+    <string name="select_gender">Select Gender</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="enter_date_of_birth">Enter Date of Birth</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="enter_phone_number">Enter Phone Number</string>
+    <string name="save">Save</string>
+
+    //Update Password
+    <string name="update_password">Update Password</string>
+    <string name="current_password">Current Password</string>
+    <string name="enter_current_password">Enter Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="enter_new_password">Enter New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="enter_confirm_new_password">Enter Confirm New Password</string>
+
+    //Greeting
+    <string name="good_morning">Good morning</string>
+    <string name="good_afternoon">Good afternoon</string>
+    <string name="good_evening">Good evening</string>
+
+    //Empty Goal
+    <string name="goal_exp">Exp</string>
+    <string name="goal_indefinite">Indefinite</string>
+    <string name="goal_piggy_bank">Piggy bank</string>
+
+    //Goals
+    <string name="my_goals">My Goals</string>
+    <string name="goal">Goal</string>
+    <string name="target">Target</string>
+    <string name="dead_line">Date Expiration</string>
+    <string name="goal_name">Goal Name</string>
+    <string name="add_goal">Add Goal</string>
+    <string name="confirm">Confirm</string>
+    <string name="progress">Progress</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="details">Details</string>
+
+    //Transaction_form
+    <string name="transaction">Transaction</string>
+    <string name="tran_title">Title</string>
+    <string name="enter_tran_title">Enter Title</string>
+    <string name="tran_amount">Amount</string>
+    <string name="enter_tran_amount">Enter Amount</string>
+    <string name="tran_type">Movement</string>
+    <string name="select_tran_type">Select Movement</string>
+    <string name="tran_category">Category</string>
+    <string name="select_tran_category">Select Category</string>
+    <string name="tran_date">Date</string>
+    <string name="enter_tran_date">Enter Date</string>
+    <string name="tran_time">Time</string>
+    <string name="enter_tran_time">Enter Time</string>
+
+    //goal_form
+    <string name="goal_title">Title</string>
+    <string name="enter_goal_title">Enter Title</string>
+    <string name="goal_target">Target</string>
+    <string name="enter_goal_target">Enter Target</string>
+    <string name="goal_dead_line">Date Expiration</string>
+    <string name="enter_goal_dead_line">Enter Date Expiration</string>
+
+    //settings
+    <string name="description_profile">Manage your personal information and account details</string>
+    <string name="description_security">Update your password and protect your account security</string>
+    <string name="description_personalization">Customize the app appearance and your experience</string>
+    <string name="description_logout">Sign out securely from your account on this device</string>
+    <string name="description_language">Choose your preferred app language</string>
+    <string name="description_theme">Switch between light, dark, or system theme</string>
+
+    //wallet
+    <string name="transaction_history">Transaction History</string>
+    <string name="view_all">View all</string>
+    <string name="add">Add</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="deposit">Deposit</string>
+    <string name="reports">Reports</string>
+
+    //main_container
+    <string name="wallet_main">Wallet</string>
+    <string name="goals_main">Goals</string>
+    <string name="settings_main">Settings</string>
+
+    //category
+    <string name="travel">Travel</string>
+    <string name="vacation">Vacation</string>
+    <string name="passport">Passport</string>
+    <string name="car">Car</string>
+    <string name="motorcycle">Motorcycle</string>
+    <string name="university">University</string>
+    <string name="married">Married</string>
+    <string name="laptop">Laptop</string>
+    <string name="house">House</string>
+    <string name="gift">Gift</string>
+
+    <string name="food">Food</string>
+    <string name="transport">Transport</string>
+    <string name="entertainment">Entertainment</string>
+    <string name="shopping">Shopping</string>
+    <string name="health">Health</string>
+    <string name="education">Education</string>
+    <string name="services">Services</string>
+    <string name="salary">Salary</string>
+    <string name="business">Business</string>
+    <string name="others">Others</string>
+
+    //gender
+    <string name="female">Female</string>
+    <string name="male">Male</string>
+
+    //nationalities
+    <string name="argentinian">Argentinian</string>
+    <string name="bolivian">Bolivian</string>
+    <string name="brazilian">Brazilian</string>
+    <string name="chilean">Chilean</string>
+    <string name="colombian">Colombian</string>
+    <string name="ecuadorian">Ecuadorian</string>
+    <string name="paraguayan">Paraguayan</string>
+    <string name="peruvian">Peruvian</string>
+    <string name="uruguayan">Uruguayan</string>
+    <string name="venezuelan">Venezuelan</string>
+
+    <string name="costa_rican">Costa Rican</string>
+    <string name="cuban">Cuban</string>
+    <string name="salvadoran">Salvadoran</string>
+    <string name="guatemalan">Guatemalan</string>
+    <string name="honduran">Honduran</string>
+    <string name="nicaraguan">Nicaraguan</string>
+    <string name="panamanian">Panamanian</string>
+
+    <string name="mexican">Mexican</string>
+
+    <string name="puerto_rican">Puerto Rican</string>
+</resources>

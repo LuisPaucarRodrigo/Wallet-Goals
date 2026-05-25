@@ -1,0 +1,154 @@
+<resources>
+    <string name="app_name">FlowTrack</string>
+    <string name="settings">Ajuste</string>
+    <string name="profile">Perfil</string>
+    <string name="security">Seguridad</string>
+    <string name="personalization">Personalización</string>
+    <string name="logout">Cerrar Sesìon</string>
+    <string name="languages">Idiomas</string>
+    <string name="themes">Temas</string>
+    <string name="system_default">Predeterminado</string>
+    <string name="spanish">Español</string>
+    <string name="english">Inglés</string>
+    <string name="light">Claro</string>
+    <string name="dark">Oscuro</string>
+    <string name="full_name">Nombre completo</string>
+    <string name="enter_full_name">Ingresa Nombre completo</string>
+    <string name="country_nationality">País/Nacionalidad</string>
+    <string name="select_country_nationality">Selecciona País/Nacionalidad</string>
+    <string name="select">Seleccionar</string>
+    <string name="gender">Genero</string>
+    <string name="select_gender">Selecciona Genero</string>
+    <string name="date_of_birth">Fecha de nacimiento</string>
+    <string name="enter_date_of_birth">Ingresa Fecha de nacimiento</string>
+    <string name="phone_number">Número de teléfono</string>
+    <string name="enter_phone_number">Ingresa Número de teléfono</string>
+    <string name="save">Guardar</string>
+
+    //Update Password
+    <string name="update_password">Actualizar Contraseña</string>
+    <string name="current_password">Contraseña Actual</string>
+    <string name="enter_current_password">Ingresar Contraseña Actual</string>
+    <string name="new_password">New Password</string>
+    <string name="enter_new_password">Ingresar Nueva Contraseña</string>
+    <string name="confirm_new_password">Confimar nueva contraseña</string>
+    <string name="enter_confirm_new_password">Ingresar Confirmacion</string>
+
+    //Greeting
+    <string name="good_morning">Buenos días</string>
+    <string name="good_afternoon">Buenas tardes</string>
+    <string name="good_evening">Buenas noches</string>
+
+    //Empty Goal
+    <string name="goal_exp">Exp</string>
+    <string name="goal_indefinite">indefinido</string>
+    <string name="goal_piggy_bank">Alcancia</string>
+
+    //Goals
+    <string name="my_goals">Mis Metas</string>
+    <string name="goal">Meta</string>
+    <string name="target">Objetivo</string>
+    <string name="dead_line">Fecha Exp</string>
+    <string name="goal_name">Nombre Meta</string>
+    <string name="add_goal">Agregar Meta</string>
+    <string name="confirm">Confirmar</string>
+    <string name="progress">Progreso</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Eliminar</string>
+    <string name="details">Detalles</string>
+
+    //Transaction_form
+    <string name="transaction">Transacción</string>
+    <string name="tran_title">Titulo</string>
+    <string name="enter_tran_title">Ingresa Titulo</string>
+    <string name="tran_amount">Monto</string>
+    <string name="enter_tran_amount">Ingresa Monto</string>
+    <string name="tran_type">Movimiento</string>
+    <string name="select_tran_type">Selecciona Movimiento</string>
+    <string name="tran_category">Categoría</string>
+    <string name="select_tran_category">Selecciona Categoría</string>
+    <string name="tran_date">Fecha</string>
+    <string name="enter_tran_date">Ingresa Fecha</string>
+    <string name="tran_time">Hora</string>
+    <string name="enter_tran_time">Ingresa Hora</string>
+
+    //goal_form
+    <string name="goal_title">Titulo</string>
+    <string name="enter_goal_title">Ingresa Titulo</string>
+    <string name="goal_target">Target</string>
+    <string name="enter_goal_target">Ingresa Target</string>
+    <string name="goal_dead_line">Fecha Expiración</string>
+    <string name="enter_goal_dead_line">Ingresa Fecha Expiración</string>
+
+    //settings
+    <string name="description_profile">Administra tu información personal y los detalles de tu cuenta</string>
+    <string name="description_security">Actualiza tu contraseña y protege la seguridad de tu cuenta</string>
+    <string name="description_personalization">Personaliza la apariencia y tu experiencia en la aplicación</string>
+    <string name="description_logout">Cierra sesión de forma segura en este dispositivo</string>
+    <string name="description_language">Elige el idioma que prefieres para la aplicación</string>
+    <string name="description_theme">Cambia entre tema claro, oscuro o del sistema</string>
+
+    /wallet
+    <string name="transaction_history">Historial de Transacciones</string>
+    <string name="view_all">Ver todo</string>
+    <string name="add">Agregar</string>
+    <string name="withdraw">Retirar</string>
+    <string name="deposit">Deposit</string>
+    <string name="reports">Reportes</string>
+
+    //main_container
+    <string name="wallet_main">Billetera</string>
+    <string name="goals_main">Metas</string>
+    <string name="settings_main">Ajustes</string>
+
+    //category
+    <string name="travel">Viajar</string>
+    <string name="vacation">Vacaciones</string>
+    <string name="passport">Pasaporte</string>
+    <string name="car">Carro</string>
+    <string name="motorcycle">Moto</string>
+    <string name="university">Universidad</string>
+    <string name="married">Matrimonio</string>
+    <string name="laptop">Laptop</string>
+    <string name="house">Casa</string>
+    <string name="gift">Regalo</string>
+
+    <string name="food">Comida</string>
+    <string name="transport">Transporte</string>
+    <string name="entertainment">Entretenimiento</string>
+    <string name="shopping">Compras</string>
+    <string name="health">Salud</string>
+    <string name="education">Educación</string>
+    <string name="services">Servicios</string>
+    <string name="salary">Salario</string>
+    <string name="business">Negocio</string>
+    <string name="others">Otros</string>
+
+    //gender
+    <string name="female">Femenino</string>
+    <string name="male">Masculino</string>
+
+    //nationality
+    <string name="argentinian">Argentino/a</string>
+    <string name="bolivian">Boliviano/a</string>
+    <string name="brazilian">Brasileño/a</string>
+    <string name="chilean">Chileno/a</string>
+    <string name="colombian">Colombiano/a</string>
+    <string name="ecuadorian">Ecuatoriano/a</string>
+    <string name="paraguayan">Paraguayo/a</string>
+    <string name="peruvian">Peruano/a</string>
+    <string name="uruguayan">Uruguayo/a</string>
+    <string name="venezuelan">Venezolano/a</string>
+
+    <string name="costa_rican">Costarricense</string>
+    <string name="cuban">Cubano/a</string>
+    <string name="salvadoran">Salvadoreño/a</string>
+    <string name="guatemalan">Guatemalteco/a</string>
+    <string name="honduran">Hondureño/a</string>
+    <string name="nicaraguan">Nicaragüense</string>
+    <string name="panamanian">Panameño/a</string>
+
+    <string name="mexican">Mexicano/a</string>
+
+    <string name="puerto_rican">Puertorriqueño/a</string>
+</resources>
