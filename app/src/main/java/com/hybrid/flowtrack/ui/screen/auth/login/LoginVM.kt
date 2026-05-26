@@ -18,6 +18,7 @@ import javax.inject.Inject
 
 sealed class AuthUiEvent() {
     data class ShowError(val errorMessage: String) : AuthUiEvent()
+    data object SuccessfulAuth : AuthUiEvent()
 }
 
 @HiltViewModel
@@ -94,7 +95,9 @@ class LoginVM @Inject constructor(
                     _eventUiState.emit(AuthUiEvent.ShowError(result.errorMessage))
                 }
 
-                is Result.Success<*> -> {}
+                is Result.Success<*> -> {
+                    _eventUiState.emit(AuthUiEvent.SuccessfulAuth)
+                }
             }
         }
     }

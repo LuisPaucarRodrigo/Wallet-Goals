@@ -15,6 +15,7 @@ import com.hybrid.flowtrack.ui.theme.LocalExtraColors
 @Composable
 fun AuthNavigation() {
     val backStack = rememberNavBackStack(Routes.Auth.Login)
+
     NavDisplay(
         backStack = backStack,
         onBack = { if (backStack.size > 1) backStack.removeLastOrNull() },
@@ -25,12 +26,14 @@ fun AuthNavigation() {
         entryProvider = entryProvider {
             entry<Routes.Auth.Login> {
                 LoginScreen(
-                    goToRegisterScreen = { backStack[backStack.lastIndex] = Routes.Auth.Register }
+                    goToRegisterScreen = { backStack[backStack.lastIndex] = Routes.Auth.Register },
+                    successfulLogin = { backStack.clear() }
                 )
             }
             entry<Routes.Auth.Register> {
                 RegisterScreen(
-                    backToLoginScreen = { backStack[backStack.lastIndex] = Routes.Auth.Login }
+                    backToLoginScreen = { backStack[backStack.lastIndex] = Routes.Auth.Login },
+                    successfulRegister = { backStack.clear() }
                 )
             }
         },

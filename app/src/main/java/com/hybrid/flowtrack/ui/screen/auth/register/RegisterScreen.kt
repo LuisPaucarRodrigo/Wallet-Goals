@@ -54,6 +54,7 @@ import kotlinx.coroutines.delay
 fun RegisterScreen(
     registerVM: RegisterVM = hiltViewModel<RegisterVM>(),
     backToLoginScreen:() -> Unit,
+    successfulRegister: () -> Unit
 ){
     val form by registerVM.formUiState.collectAsState()
     val canSave = registerVM.canSave()
@@ -65,11 +66,12 @@ fun RegisterScreen(
         registerVM.eventUiState.collect { event ->
             when(event){
                 is AuthUiEvent.ShowError -> {
-                    delay(300)
                     error = Error( showError = true, errorMessage = event.errorMessage )
                     delay(3000)
                     error = Error()
                 }
+
+                AuthUiEvent.SuccessfulAuth -> { successfulRegister() }
             }
         }
     }

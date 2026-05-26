@@ -91,6 +91,7 @@ class RegisterVM @Inject constructor(
                 }
 
                 is Result.Success -> {
+                    _eventUiState.emit(AuthUiEvent.SuccessfulAuth)
                 }
             }
         }
